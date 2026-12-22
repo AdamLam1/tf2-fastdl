@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/icemagic/ice_crystals"
+	"$selfillum" "1"
+	"$phong" "1"
+	"$phongexponent" "35"
+	"$phongboost" "4"
+	"$phongfresnelranges" "[0.3 0.8 2]"
+	"$phongtint" "[0.85 0.95 1]"
+	"$halflambert" "1"
+	"$rimlight" "1"
+	"$rimlightexponent" "4"
+	"$rimlightboost" "1.6"
+	"$surfaceprop" "ice"
+}

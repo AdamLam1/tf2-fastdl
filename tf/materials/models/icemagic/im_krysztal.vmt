@@ -1,0 +1,15 @@
+"VertexLitGeneric"
+{
+"$basetexture" "models/icemagic/im_krysztal"
+"$translucent" "1"
+"$nocull" "1"
+"$envmap" "env_cubemap"
+"$envmaptint" "[.35 .42 .5]"
+"$phong" "1"
+"$phongexponent" "24"
+"$phongboost" "2.2"
+"$phongfresnelranges" "[.3 .7 1.6]"
+"$rimlight" "1"
+"$rimlightexponent" "3"
+"$rimlightboost" "1.6"
+}

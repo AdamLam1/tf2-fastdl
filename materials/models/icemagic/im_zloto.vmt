@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+"$basetexture" "models/icemagic/im_farby"
+"$envmap" "env_cubemap"
+"$envmaptint" "[.55 .4 .15]"
+"$phong" "1"
+"$phongexponent" "20"
+"$phongboost" "3"
+"$phongfresnelranges" "[.4 .8 1]"
+}
